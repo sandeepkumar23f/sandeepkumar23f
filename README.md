@@ -55,7 +55,7 @@ const sandeep: Developer = {
     devops: ["Docker", "GitHub Actions", "Vercel", "Render"]
   },
   highlights: [
-    "800+ DSA problems solved (LeetCode + GFG)",
+    "1000+ DSA problems solved (LeetCode + GFG)",
     "Student Coordinator, Training & Placement Cell",
     "Built apps used by my college (CompetiX, HireReach)"
   ],
