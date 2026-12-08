@@ -44,7 +44,7 @@
 const sandeep: Developer = {
   name: "Sandeep Kumar",
   role: "Full Stack Web & App Developer | GenAI Builder",
-  education: "B.Tech CSE (IoT) @ GEC Siwan, graduating May 2027",
+  education: "B.Tech CSE @ GEC Siwan, graduating May 2027",
   location: "India 🇮🇳",
   stack: {
     frontend: ["React", "Next.js", "React Native", "TypeScript"],
