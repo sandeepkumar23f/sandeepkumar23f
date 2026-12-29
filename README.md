@@ -2,7 +2,6 @@
 <img src="https://raw.githubusercontent.com/sandeepkumar23f/sandeepkumar23f/main/banner.png" width="100%" />
 
 <br/>
-
 <img src="https://readme-typing-svg.demolab.com?font=Sora&weight=700&size=30&pause=1000&color=38BDF8&center=true&vCenter=true&width=900&lines=Full+Stack+Web+%26+App+Developer;MERN+%2B+GenAI+Engineer;Building+LLM%2C+RAG+%26+Multi-Agent+Apps;React+Native+Developer;Turning+Ideas+Into+Products" alt="Typingg SVG" />
 
 <br/><br/>
